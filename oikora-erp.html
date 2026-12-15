@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oikora ERP — School Management System (Laravel, PostgreSQL, AWS)</title>
+<meta name="description" content="Oikora ERP is a complete school management system by Anirban Routh. Many schools run on one platform with fully separate data — students, staff, admissions, fees and payments, attendance and reports. Built with Laravel, PostgreSQL, Livewire and AWS.">
+<meta name="author" content="Anirban Routh">
+<meta name="theme-color" content="#01080e">
+<link rel="canonical" href="https://anirbanrouth.in/oikora-erp.html">
+<link rel="icon" type="image/svg+xml" href="./images/profile.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anirban Routh">
+<meta property="og:title" content="Oikora ERP — School Management System (Laravel, PostgreSQL, AWS)">
+<meta property="og:description" content="A complete school management system: many schools on one platform with fully separate data — students, staff, admissions, fees and payments, attendance and reports.">
+<meta property="og:url" content="https://anirbanrouth.in/oikora-erp.html">
+<meta property="og:image" content="https://anirbanrouth.in/images/oikora_home.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Oikora ERP", "operatingSystem": "Web", "applicationCategory": "BusinessApplication", "url": "https://anirbanrouth.in/oikora-erp.html", "sameAs": "https://app.oikora.in", "screenshot": "https://anirbanrouth.in/images/oikora_home.jpg", "programmingLanguage": "PHP", "description": "A complete school management system: admissions, fees and online payments, attendance, promotions and reports for many schools on one platform, each with fully separate data.", "author": {"@type": "Person", "name": "Anirban Routh", "url": "https://anirbanrouth.in"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="./index.html" aria-label="Anirban Routh — home"><img src="./images/profile.svg" alt="" width="38" height="38"><span>Anirban Routh</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navList">Menu</button>
+    <nav aria-label="Main"><ul id="navList"><li><a href="./index.html">Home</a></li><li><a href="./about.html">About</a></li><li><a href="./projects.html" aria-current="page">Projects</a></li><li><a href="./contact.html">Contact</a></li></ul></nav>
+  </div>
+</header>
+<main id="main" class="detail">
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="crumbs"><a href="./projects.html">← All projects</a></p>
+    <p class="eyebrow">Web application</p>
+    <h1>Oikora ERP</h1>
+    <p class="role">Complete School Management System</p>
+    <p class="lead">
+      Oikora is a school management system that lets many schools run on one platform, each with its own fully separate data. It covers the whole school year: students, staff, admissions, fees and payments, attendance and year-end reports — from the office desk to the teacher's classroom.
+    </p>
+    <ul class="chips"><li class="chip accent">Multi-tenant</li><li class="chip accent">Live · pre-release</li><li class="chip accent">AWS</li></ul>
+    <ul class="ticks meta"><li><strong>Role:</strong> Full-Stack Developer (design, build and hosting)</li><li><strong>Context:</strong> Independent product, built from 2026 — currently in pre-release</li><li><strong>Live App:</strong> <a href="https://app.oikora.in" rel="noopener">app.oikora.in</a></li></ul>
+    <div class="btn-row"><a class="btn primary" href="https://app.oikora.in" rel="noopener">Open live app</a><a class="btn" href="https://app.oikora.in/apply/demo" rel="noopener">Try a live admission form</a></div>
+    <div class="callout"><strong>In plain words:</strong> One platform that a school can actually run on: parents apply online and pay fees, staff take attendance and mark it up, the office issues receipts and reports — and no school can ever see another school's data.</div>
+  </div>
+</section>
+<section style="padding-top:8px">
+  <div class="wrap shots">
+    <figure><div class="shot"><img src="./images/oikora_home.jpg" alt="Oikora home screen for a principal: needs-you-today list, attendance summary, fees collected and coming up cards" loading="lazy" width="1920" height="1200"></div><figcaption>Home screen</figcaption></figure>
+    <figure><div class="shot"><img src="./images/oikora_attendance.jpg" alt="Oikora attendance page: present, absent and late counts for the day, with each class section's state and time saved" loading="lazy" width="1920" height="1200"></div><figcaption>Attendance today</figcaption></figure>
+    <figure><div class="shot"><img src="./images/oikora_student.jpg" alt="Oikora student profile: attendance, fees due, guardians and personal details in one card" loading="lazy" width="1920" height="1578"></div><figcaption>Student profile</figcaption></figure>
+  </div>
+</section>
+<section style="padding:24px 0 0"><div class="wrap"><div class="stats"><div class="stat"><b>50+ pages</b><span>staff, parent and office views</span></div><div class="stat"><b>Row-level security</b><span>every school's data is separate at the database level</span></div><div class="stat"><b>3 languages</b><span>English, Bengali and Hindi in the interface</span></div><div class="stat"><b>AWS hosted</b><span>PDFs on Lambda, files on S3</span></div></div></div></section>
+<nav class="jump" aria-label="On this page"><div class="wrap"><ul><li><a href="#problem-solution">Why it exists</a></li><li><a href="#features">What it does</a></li><li><a href="#tech">Tech stack</a></li><li><a href="#security">How the separation works</a></li><li><a href="#future">What's next</a></li></ul></div></nav>
+<section id="problem-solution"><div class="wrap"><div class="section-head"><p class="eyebrow">Why it exists</p><h2>The problem and the solution</h2></div><div class="grid g2 ps"><div class="card"><h3>The problems</h3>
+<ul class="pts"><li><strong>Fragmented tools:</strong> schools run students in one spreadsheet, fees in another, attendance on paper — nothing talks to the rest.</li>
+<li><strong>The morning rush:</strong> attendance must reach every class within minutes of the bell, not hours later.</li>
+<li><strong>Fee chaos:</strong> cash, UPI, online and counter payments mixing together, with no single clear receipt trail.</li>
+<li><strong>Multi-school risk:</strong> when one platform hosts many schools, a careless query can leak one school's data to another.</li></ul>
+</div><div class="card"><h3>The Oikora fix</h3>
+<ul class="pts"><li><strong>One system for the whole year:</strong> admissions to year-end reports, one place instead of many.</li>
+<li><strong>Attendance alerts in minutes:</strong> each class's state updates as teachers save, with the morning rush handled from the first bell.</li>
+<li><strong>Fees the school shapes:</strong> fee heads, concessions and late fines per school, receipts for every payment, and online money going straight to the school's own Razorpay account.</li>
+<li><strong>Separation at the database:</strong> row-level security on every school-owned table, so the app cannot mix one school's rows with another's even if a bug appears.</li></ul>
+</div></div></div></section>
+<section id="features"><div class="wrap"><div class="section-head"><p class="eyebrow">Features</p><h2>What it does</h2></div><div class="grid g2 feat"><div class="card"><h3>People, from A to Z</h3>
+<ul>
+<li><strong>Students and guardians:</strong> full records, class work, roll numbers, subject choices and history in one profile card.</li>
+<li><strong>Staff:</strong> records, roles and permissions set at the organisation, school, class or section level.</li>
+<li><strong>Admissions:</strong> online application forms, versions of the guardian's details, and forms exported to one or two pages of PDF.</li>
+</ul>
+</div>
+<div class="card"><h3>Fees through the year</h3>
+<ul>
+<li><strong>Fee heads the school defines:</strong> groups, codes and switches — concession, late fine, what parents can see.</li>
+<li><strong>Every payment tracked:</strong> cash, UPI, card machine, bank and online, one shared receipt series with the payment letter.</li>
+<li><strong>Online is the school's money:</strong> Razorpay and UPI into the school's own account, checked against the counter.</li>
+</ul>
+</div>
+<div class="card"><h3>Attendance and the school day</h3>
+<ul>
+<li><strong>Per-section states:</strong> not taken, done, with the time each teacher saved.</li>
+<li><strong>Alerts within minutes</strong> of the bell, so the office knows the state of every class as the day starts.</li>
+<li><strong>Year of attendance</strong> on the student's own profile and in reports.</li>
+</ul>
+</div>
+<div class="card"><h3>Year-end and documents</h3>
+<ul>
+<li><strong>Promotion and leaving:</strong> moving students between classes, and the records of those who leave.</li>
+<li><strong>Reports and PDFs:</strong> heavy jobs run on AWS Lambda, files on S3, never inside the normal page request.</li>
+<li><strong>English, Bengali and Hindi</strong> across the whole interface.</li>
+</ul>
+</div></div></div></section>
+<section id="tech"><div class="wrap"><div class="section-head"><p class="eyebrow">Technology</p><h2>Tech stack</h2></div><div class="table-wrap"><table class="spec">
+<thead>
+<tr>
+<th>Component</th>
+<th>Technology</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Backend</td><td>Laravel (PHP 8.4)</td><td>One app server for everything, with business rules in service classes, not in the pages.</td></tr>
+<tr><td>Database</td><td>PostgreSQL 18</td><td>Row-level security and tamper-proof fingerprinting run at the database level, not in app code.</td></tr>
+<tr><td>Front-end</td><td>Blade + Livewire</td><td>Fast page components without a separate front-end build; a PWA for parents on phones.</td></tr>
+<tr><td>Heavy work</td><td>AWS Lambda + S3</td><td>Every PDF, export and large job runs on Lambda and never inside a normal page request.</td></tr>
+<tr><td>PDFs</td><td>Gotenberg on Lambda</td><td>Bruce-force reliable HTML-to-PDF, streamed back by size.</td></tr>
+<tr><td>Payments</td><td>Razorpay + UPI</td><td>Online money lands in the school's own account, confirmed back into the receipts.</td></tr>
+<tr><td>Exports</td><td>OpenSpout</td><td>Streamed CSV/Excel for big lists without filling up memory.</td></tr>
+</tbody>
+</table></div></div></section>
+<section id="security"><div class="wrap"><div class="section-head"><p class="eyebrow">Separation</p><h2>How one platform keeps many schools apart</h2><p>The hard part of a multi-school system is that a single bug could mix one school's data with another's. Oikora is built so that can't happen.</p></div><div class="grid g2 perms"><div class="perm"><code>Row-level security</code><div>
+<strong>Enforced in the database:</strong> every school-owned table carries an RLS policy, and the app sets the session's school through a shared transaction helper. A wrong query simply sees no rows, not the wrong rows.
+</div></div><div class="perm"><code>Links across tables</code><div>
+<strong>school_id plus the id:</strong> records that belong to a school are always referenced with the school's id too, so an id alone can never point the wrong way.
+</div></div><div class="perm"><code>Audit trail</code><div>
+<strong>Fingerprinted writes:</strong> protected columns carry a tamper-proof fingerprint; the app never writes the audit tables by hand, and erased data is recorded, not silently deleted.
+</div></div><div class="perm"><code>Cross-school tests</code><div>
+<strong>Every page and API is tested</strong> with a user from school A opening school B's records: the answer must always be "not found".
+</div></div></div></div></section>
+<section id="future"><div class="wrap"><div class="section-head"><p class="eyebrow">What's next</p><h2>What's coming</h2></div><div class="grid g2 feat"><div class="card"><h3>From pre-release to schools</h3>
+<p>The ERP core is in pre-release now. Next: onboarding real schools, the parent-facing Oikora app, and the full fee and report cycle through a live year.</p>
+</div><div class="card"><h3>ID cards through Oikora</h3>
+<p>Schools will get ID cards from the separate Oikora ID card app, linked to the ERP — sign in with the ERP, design the card, issue it. The two apps stay separate on purpose.</p>
+</div><div class="card"><h3>Custom branding</h3>
+<p>Premium schools get their own domain and their own accent colour; the default theme stays the Oikora rose for everyone else.</p>
+</div><div class="card"><h3>Tamper-proofing, level D</h3>
+<p>Stronger, verifiable audit protection — planned for early 2027, never promised to clients until it's built and checked.</p>
+</div></div></div></section>
+<section><div class="wrap"><div class="card author">
+  <img src="./images/profile.svg" alt="" width="72" height="72">
+  <div><h3>Built by Anirban Routh</h3>
+  <p>Full-stack developer building web apps, Android apps and automation tools. MCA student at the University of North Bengal.</p>
+  <div class="btn-row" style="margin-top:14px"><a class="btn" href="./projects.html">All projects</a><a class="btn" href="./about.html">About me</a><a class="btn" href="https://github.com/anirban1011" rel="noopener">GitHub</a><a class="btn" href="https://linkedin.com/in/anirbanrouth" rel="noopener">LinkedIn</a><a class="btn" href="./contact.html">Contact</a></div></div>
+</div></div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <span>© 2026 Anirban Routh</span>
+    <ul>
+      <li><a href="https://github.com/anirban1011" rel="noopener">GitHub</a></li>
+      <li><a href="https://linkedin.com/in/anirbanrouth" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://leetcode.com/anirban1011" rel="noopener">LeetCode</a></li>
+      <li><a href="mailto:anirban@anirbanrouth.in">anirban@anirbanrouth.in</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="./assets/js/site.js"></script>
+</body>
+</html>
