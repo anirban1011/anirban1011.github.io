@@ -10,6 +10,57 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // ── Project image lightbox ──
+  const shotImgs = document.querySelectorAll(".card.project img, .shot img, .shots img");
+  if (shotImgs.length) {
+    const lb = document.createElement("div");
+    lb.className = "lightbox";
+    lb.setAttribute("role", "dialog");
+    lb.setAttribute("aria-modal", "true");
+    lb.setAttribute("aria-label", "Enlarged project screenshot");
+    lb.hidden = true;
+    lb.innerHTML =
+      '<button type="button" class="lightbox-close" aria-label="Close enlarged image">&times;</button>' +
+      '<img class="lightbox-img" alt="">' +
+      '<p class="lightbox-cap"></p>';
+    document.body.appendChild(lb);
+
+    const lbImg = lb.querySelector(".lightbox-img");
+    const lbCap = lb.querySelector(".lightbox-cap");
+    const lbClose = lb.querySelector(".lightbox-close");
+    let lastFocus = null;
+
+    const openLb = (img) => {
+      lastFocus = document.activeElement;
+      lbImg.src = img.currentSrc || img.src;
+      lbImg.alt = img.alt || "";
+      lbCap.textContent = img.alt || "";
+      lb.hidden = false;
+      document.body.classList.add("lb-open");
+      lbClose.focus();
+    };
+    const closeLb = () => {
+      lb.hidden = true;
+      document.body.classList.remove("lb-open");
+      if (lastFocus) lastFocus.focus();
+    };
+
+    shotImgs.forEach((img) => {
+      img.setAttribute("tabindex", "0");
+      img.setAttribute("role", "button");
+      img.setAttribute("aria-label", "Enlarge: " + (img.alt || "project image"));
+      img.addEventListener("click", () => openLb(img));
+      img.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLb(img); }
+      });
+    });
+    lbClose.addEventListener("click", closeLb);
+    lb.addEventListener("click", (e) => { if (e.target === lb) closeLb(); });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !lb.hidden) closeLb();
+    });
+  }
+
   // ── Contact form (only on contact.html) ──
   const form = document.getElementById("contactForm");
   if (!form) return;

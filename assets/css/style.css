@@ -337,5 +337,20 @@ table.spec thead th { color: var(--orange); font-size: 13px; letter-spacing: .06
 .detail details[open] summary { color: var(--hl); }
 .callout { border-left-color: var(--orange); background: rgba(254,161,95,.06); }
 .callout strong { color: var(--orange) !important; }
+
+/* Lightbox: project images open large; close with the ×, the Esc key, or a click outside */
+.card.project img, .shot img, .shots img { cursor: zoom-in; }
+.lightbox { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; padding: 24px;
+  background: rgba(1, 8, 14, .92); animation: lb-fade .18s ease; }
+.lightbox[hidden] { display: none; }
+.lightbox-img { max-width: min(1280px, 92vw); max-height: 84vh; width: auto; height: auto;
+  border: 1px solid var(--border); border-radius: var(--radius); background: #fff; box-shadow: 0 24px 64px rgba(0,0,0,.5); }
+.lightbox-cap { color: var(--muted); font-size: .95rem; margin-top: 12px; max-width: 80vw; text-align: center; }
+.lightbox-close { position: absolute; top: 18px; right: 18px; width: 48px; height: 48px; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 30px; line-height: 1;
+  cursor: pointer; display: grid; place-items: center; }
+.lightbox-close:hover { border-color: var(--teal); color: var(--teal); }
+body.lb-open { overflow: hidden; }
+@keyframes lb-fade { from { opacity: 0; } to { opacity: 1; } }
 .detail .chips .chip.accent { background: rgba(67,217,173,.08); }
 @media (max-width: 860px) { .jump { top: 68px; } .detail h2 { font-size: 1.5rem; } }
